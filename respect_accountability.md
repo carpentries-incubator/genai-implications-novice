@@ -61,7 +61,7 @@ In 2009 the planetary boundary concept was introduced, this aimed to define the 
 
 ![The evolution of the planetary boundaries framework. How boundaries have been breached over time](fig/PB-over-time-v3_2_resized.jpg)
  
-The evolution of the planetary boundaries framework. Licenced under CC BY-NC-ND 3.0 (Credit: Azote for Stockholm Resilience Centre, Stockholm University. Based on Sakschewski and Caesar et al. 2025, Richardson et al. 2023, Steffen et al. 2015, and Rockström et al. 2009).
+[The evolution of the planetary boundaries framework.](https://www.stockholmresilience.org/research/planetary-boundaries.html) Licenced under CC BY-NC-ND 3.0 (Credit: Azote for Stockholm Resilience Centre, Stockholm University. Based on Sakschewski and Caesar et al. 2025, Richardson et al. 2023, Steffen et al. 2015, and Rockström et al. 2009).
 
 To stay within planetary boundaries we need to operate within the carrying capacity of the Earth. In 2015, carrying capacity was  defined as 'the maximum sustained environmental intervention a natural system can withstand without experiencing negative changes in structure or functioning that are difficult or impossible to revert'. A series of annual per capita limits were defined across 16 categories to assess human activity against carrying capacity.
 
