@@ -90,7 +90,7 @@ These five principles sit alongside the four principles defined in [The Singapor
 
 Many of the topics introduced are interconnected. Create a concept map of the key themes introduced in this lesson and how they interact.
 
-This could be done either on paper or using [Exaclidraw](https://excalidraw.com/).
+This could be done either on paper or using [Excalidraw](https://excalidraw.com/).
 
 Share your drawing with the group. Are there key themes emerging across the different drawings?
 
