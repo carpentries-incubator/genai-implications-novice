@@ -34,7 +34,7 @@ This is demonstrated through:
 
 This includes acknowledging the use of tools such as emerging technologies, e.g. Generative AI.
 
-## Open Acccess versus Open Source
+## Open Access versus Open Source
 
 There is a wide range of Generative AI and more specifically, Large Language Models that are "free" to use without registering for an account. These often offer very little control over what data is collected during use and re-used for future model training.
 
@@ -46,7 +46,7 @@ Margaret McCartney, 2018
 
 ::::::::::::::::::::::::::::::::::::::::::::::::
 
-Although subscriptions provide a level of control over what data is collected about your use, their is limited information available about how the tool was created. They are often closed source.
+Although subscriptions provide a level of control over what data is collected about your use, there is limited information available about how the tool was created. They are often closed source.
 
 How do you know you have used an appropriate method, if you do not know how the tool is deciding what to present to you?
 
@@ -112,14 +112,14 @@ You can also view the plots generated as part of the chat:
 Answer the questions:
 
 - Was the question answered?
-- Where may the question answer of deviated?
+- Where may the question's answer have deviated?
 - Was there a risk of creating a non-reproducible result?
 
 :::::::::::::::::::::::: solution 
 
 Generative AI tools may ask follow-up questions which could potentially lead you away from your data analysis aims.
 
-Always ask a model how it has come to a conclusion and share the code it has used to generate the reportes repsonse. 
+Always ask a model how it has come to a conclusion and share the code it has used to generate the reported response. 
 
 This will enable you to verify the model outputs.
 
@@ -131,7 +131,7 @@ This will enable you to verify the model outputs.
 
 Research can take many forms. Traditional papers, software papers, software packages, contributions to open source projects or blog posts.
 
-In May 2026, Nature reported on an increase of fake references in Bio-medical science papers. A study audited 2.5 million papers available via the PubMed Central (PMC) Open Access database published between January 2023 and February 2026. 300,000 were found to create fake references.
+In May 2026, Nature reported on an increase of fake references in Bio-medical science papers. A study audited 2.5 million papers available via the PubMed Central (PMC) Open Access database published between January 2023 and February 2026. 300,000 were found to contain fake references.
 
 See: [Surge in fake citations uncovered by audit of 2.5 million biomedical-science papers](https://www.nature.com/articles/d41586-026-00748-w#ref-CR1)
 
@@ -151,7 +151,7 @@ The Journal for Open Source Software (JOSS), provides [guidance on AI use for bo
 
 Do you agree with the different guidance for authors and reviewers?
 
-Interestingly, the [Comprehensive R Archive Network (CRAN) Repository Policy](https://cran.r-project.org/web/packages/policies.html) does not mention AI. However, "The ownership of copyright and intellectual property rights of all components of the package must be clear and unambiguous", and authors are responsbible for ensuring there is no infringement or misrepresentation of copyright or licences.
+Interestingly, the [Comprehensive R Archive Network (CRAN) Repository Policy](https://cran.r-project.org/web/packages/policies.html) does not mention AI. However, "The ownership of copyright and intellectual property rights of all components of the package must be clear and unambiguous", and authors are responsible for ensuring there is no infringement or misrepresentation of copyright or licences.
 
 ::::::::::::::::::::::::::::::::::::: discussion
 
@@ -159,9 +159,9 @@ Interestingly, the [Comprehensive R Archive Network (CRAN) Repository Policy](ht
 
 Visit the website of a prominent journal in your field.
 
-Does the author guidelines have any information about about AI generated content?
+Do the author guidelines have any information about AI generated content?
 
-An example is the [BERA Journal Author Guidelines](https://bera-journals.onlinelibrary.wiley.com/hub/journal/14678535/forauthors.html?gad_campaignid=22804079273&gad_source=1&gclid=EAIaIQobChMIpff3vbqHlQMVCJJQBh0y1jdMEAAYASABEgJfwvD_BwE&utm_campaign=R3MR425&utm_content=SocBehavSci&utm_medium=cpc&utm_source=google).
+An example, the [BERA Journal Author Guidelines](https://bera-journals.onlinelibrary.wiley.com/hub/journal/14678535/forauthors.html?gad_campaignid=22804079273&gad_source=1&gclid=EAIaIQobChMIpff3vbqHlQMVCJJQBh0y1jdMEAAYASABEgJfwvD_BwE&utm_campaign=R3MR425&utm_content=SocBehavSci&utm_medium=cpc&utm_source=google).
 
 Is there anything that surprises you?
 
